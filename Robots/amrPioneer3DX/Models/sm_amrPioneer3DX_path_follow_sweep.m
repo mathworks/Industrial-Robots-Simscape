@@ -3,7 +3,7 @@ function sm_amrPioneer3DX_path_follow_sweep(mdl,sweep_type)
 % Pass string 'Speed', 'Lookahead', or 'Max Yaw Rate' to sweep that
 % parameter
 %
-% Copyright 2021-2025 The MathWorks, Inc.
+% Copyright 2021-2026 The MathWorks, Inc.
 
 open_system(mdl);
 
@@ -76,7 +76,6 @@ for i = 1:length(target_vel_set)
     
     simlog_sm_amrPioneer3DX_path_follow = out.simlog_sm_amrPioneer3DX_path_follow;
     assignin('base','simlog_sm_amrPioneer3DX_path_follow',simlog_sm_amrPioneer3DX_path_follow);
-    sm_amrPioneer3DX_path_follow_plot1path
     
     simlog_t = simlog_sm_amrPioneer3DX_path_follow.Robot.x6_DOF_Joint_Chassis.Px.p.series.time;
     end_time = simlog_t(end);
